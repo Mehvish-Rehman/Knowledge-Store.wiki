@@ -1,4 +1,3 @@
-[[Contact]]
-[[Address]]
-[[Registration]]
-***
+* [[Contact]]
+* [[Address]]
+* [[Registration]]
